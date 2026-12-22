@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="PostControl.Server/PostControl.Server.csproj" />
   <Project Path="PostControl.Shared/PostControl.Shared.csproj" />
+  <Project Path="PostControl.Turnstile/PostControl.Turnstile.csproj" Id="6b0b4866-9b31-497b-8ca6-19a503c59519" />
   <Project Path="PostControl.Web/PostControl.Web.csproj" />
 </Solution>

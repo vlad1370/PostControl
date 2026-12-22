@@ -4,6 +4,7 @@ using Microsoft.EntityFrameworkCore;
 using PostControl.Web.Data;
 using PostControl.Web.Hubs;
 using PostControl.Web.Models;
+using PostControl.Shared.Models;
 
 namespace PostControl.Web.Controllers;
 
@@ -182,15 +183,4 @@ public class GuardApiController : ControllerBase
     {
         await _hub.Clients.All.SendAsync("ReceiveEvent", eventData);
     }
-}
-
-public class AccessRequest
-{
-    public string CardId { get; set; }
-    public int PpId { get; set; }
-}
-
-public class UnblockRequest
-{
-    public string CardId { get; set; }
 }

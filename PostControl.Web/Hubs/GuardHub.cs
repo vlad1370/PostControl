@@ -16,4 +16,10 @@ public class GuardHub : Hub
         });
         await base.OnConnectedAsync();
     }
+
+    public async Task ReceiveEvent(object eventData)
+    {
+        await Clients.All.SendAsync("ReceiveEvent", eventData);
+    }
+
 }

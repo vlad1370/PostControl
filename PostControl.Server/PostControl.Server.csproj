@@ -2,6 +2,9 @@
 
   <ItemGroup>
     <ProjectReference Include="..\PostControl.Shared\PostControl.Shared.csproj" />
+	<ProjectReference Include="..\PostControl.Web\PostControl.Web.csproj" />
+	<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.8" />
+	<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.28" />
   </ItemGroup>
 
   <PropertyGroup>
